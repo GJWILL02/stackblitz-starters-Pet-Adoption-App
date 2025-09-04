@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: black;
+  background-color: white;
+}
+
+h1 {
+  font-weight: bold;
+  font-size: 1.5rem;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  margin-top: 160px;
+}
+
+div {
+  margin: auto;
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  background-color: darkcyan;
+  color: white;
+  width: 150px;
+  margin: auto;
+  display: flex;
+  cursor: pointer;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 5px;
+}
+
+button:hover {
+  background-color: darkgreen;
+  color: blanchedalmond;
+}
